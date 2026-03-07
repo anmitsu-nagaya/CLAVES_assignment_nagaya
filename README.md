@@ -12,8 +12,9 @@ https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%BC%E3%83%88
 3/6（金）～ <br>
 計　時間
 
-## 使用技術
-- Java 21
+## 環境
+- OS：Windows11
+- Java：21.0.8
 
 ## 参考文献
 [時間計算量と空間計算量とは？アルゴリズムの性能を測る基本指標](https://qiita.com/oharu121/items/5c124e4c9eca284976b4)<br>
