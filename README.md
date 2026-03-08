@@ -16,9 +16,35 @@ https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%BC%E3%83%88
 - OS：Windows11
 - Java：21.0.8
 
+## 受講生管理システム
+- GET処理
+  - 初回レンダリング時の一覧表示
+  - 検索後の一覧表示
+  - 登録後・論理削除後の一覧表示
+  - 更新後の一覧表示　
+|　HTTPメソッド　　　| 処理後の表示方法　| 　最悪計算時間　|　空間計算量 | 安定性|手法|
+|----------------|----------|--------------|------------|----------|--------|
+| バブルソート    | $`n^2`$  | $`n^2`$      | 1          |    〇   |     交換  |
+| 選択ソート    | $`n^2`$  | $`n^2`$      | 1          |    ✕   |     交換  |
+| クイックソート |   $n \log n$|  $`n^2`$ | $\log n$  | ✕  |  パーティショニング|
+| マージソート   |   $n \log n$ |  $n \log n$ | n  | 〇  |　マージ  |
+
+- POST処理で
+
+## 一般的なソート
+|　ソート名　　　| 平均計算時間　| 　最悪計算時間　|　空間計算量 | 安定性|手法|
+|----------------|----------|--------------|------------|----------|--------|
+| バブルソート    | $`n^2`$  | $`n^2`$      | 1          |    〇   |     交換  |
+| 選択ソート    | $`n^2`$  | $`n^2`$      | 1          |    ✕   |     交換  |
+| クイックソート |   $n \log n$|  $`n^2`$ | $\log n$  | ✕  |  パーティショニング|
+| マージソート   |   $n \log n$ |  $n \log n$ | n  | 〇  |　マージ  |
+
 ## 参考文献
 [時間計算量と空間計算量とは？アルゴリズムの性能を測る基本指標](https://qiita.com/oharu121/items/5c124e4c9eca284976b4)<br>
-[ソートアルゴリズム徹底解説: 各ソートの実装と比較](https://zenn.dev/brainyblog/articles/sort-algorithms-explained)
+[ソートアルゴリズム徹底解説: 各ソートの実装と比較](https://zenn.dev/brainyblog/articles/sort-algorithms-explained)<br>
+[【アルゴリズム】O記法ってなに？初心者必見、プログラムの計算時間を見積もる。](https://note.com/strictlyes/n/n82d0a3874256)<br>
+[JDK21 APIドキュメント クラスRuntime](https://docs.oracle.com/javase/jp/21/docs/api/java.base/java/lang/Runtime.html)
+[テクノロジー：SQLの基礎 ソート順序](https://www.oracle.com/jp/technical-resources/articles/sql101/o32sql.html)
 
 ## 操作イメージ
 
