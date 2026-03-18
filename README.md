@@ -67,7 +67,7 @@ PFリンク：https://github.com/anmitsu-nagaya/StudentManagement<br>
 ## 検証結果
 
 
-## 参考文献
+## 参考サイトリンク
 [時間計算量と空間計算量とは？アルゴリズムの性能を測る基本指標](https://qiita.com/oharu121/items/5c124e4c9eca284976b4)<br>
 [ソートアルゴリズム徹底解説: 各ソートの実装と比較](https://zenn.dev/brainyblog/articles/sort-algorithms-explained)<br>
 [【アルゴリズム】O記法ってなに？初心者必見、プログラムの計算時間を見積もる。](https://note.com/strictlyes/n/n82d0a3874256)<br>
@@ -76,6 +76,9 @@ PFリンク：https://github.com/anmitsu-nagaya/StudentManagement<br>
 [JDK21 APIドキュメント クラスSystem
 currentTimeMillis()クラス](https://docs.oracle.com/javase/jp/21/docs/api/java.base/java/lang/System.html#currentTimeMillis)<br>
 [JDK21 APIドキュメント クラスRandom](https://docs.oracle.com/javase/jp/21/docs/api/java.base/java/util/Random.html)
+[Junitで単体テストをする。](https://qiita.com/ryuutamaehara/items/c8efb304b73cc0542e6f)
+[Java のメソッドで複数の値を返す方法あれこれ (Generics, Record, Triple, Tuple, 標準ライブラリや外部ライブラリを使用)](https://qiita.com/niwasawa/items/f9ed6552e18b2fa6bcbe)
+[【保存版】Gitコマンド一覧と基本的な使い方まとめ](https://qiita.com/SunSunTech/items/d4a7cb524ea55ae50986#git-status)
 
 ## 操作イメージ
 

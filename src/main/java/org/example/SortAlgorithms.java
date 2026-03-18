@@ -2,10 +2,10 @@ package org.example;
 
 public class SortAlgorithms {
 
-  public  void bubbleSort(int[] array){
+  public  void bubbleSort(Integer[] array){
 
   }
-  public  void mergeSort(int[] array){
+    public  void mergeSort(Integer[] array){
 
   }
 
