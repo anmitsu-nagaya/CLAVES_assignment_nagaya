@@ -9,16 +9,51 @@ AIは使用せず取り組んでください。<br>
 https://ja.wikipedia.org/wiki/%E3%82%BD%E3%83%BC%E3%83%88
 
 ## 取り組み期間
-3/6（金）～ <br>
-計　時間
+3/6（金）～ 3/19（木）<br>
+計 約15時間
+
+## 良かった点
+- バブルソートはロジックがシンプルで書きやすかった。計算時間が長いのがデメリットとあったが、今回10000件のソートでも実行における待ち時間はそこまで長くは感じなかった。
+- マージソートは難しく、自力での実装は断念したが、非常に学びの多い実装だった。Wikiに乗っていたコードサンプルを真似て実行が成功した状態だが、そもそもjavaのメソッドの再帰呼び出しという新しい概念を知ることができ、もっと技術面での習得が必要だと感じた。こちらもメモリ量を消費するとあり計測を試みたが、正確に計測できていないようだった。
 
 ## 環境
 - OS：Windows11
 - 言語：Java 21.0.8
 - IDE：IntelliJ IDEA 2025.2.2
 
+## 進捗
+- READMEにて、今回の課題の取り組み内容を記述しました。
+- ソートの実装と計測の実装は、一通り試した状態です。
+  - ソート：バブルは自力、マージはWikiのサンプルコードにかなり頼った形
+  - メモリ計測と経過時間計測を試しましたが、上手く動作せず、まだ修正できていません。
+- READMEで立てた計画のうち、仮説検証は提出期限に間に合いませんでした。
+- ブランチを切り、プルリクエストを作成しました。
+
+## 実行方法
+### リポジトリのクローン
+````
+git clone https://github.com/anmitsu-nagaya/CLAVES_assignment_nagaya
+````
+### ソート実行コード
+以下のmainクラスにデータ件数を入力し、実行してください。
+````
+public static void main(String[] args) {
+      RunMeasurement runMeasurement = new RunMeasurement();
+      runMeasurement.runResult(データ件数を入力);
+    }
+````
+
+## ディレクトリ構成
+````
+.
+├─ src/main/java/org/example/   
+│  └─ DataGenerator/      # ランダム、昇順、降順のデータを作成
+│  └─ Main/　　　　　　　　#　mainメソッド
+│  └─ RunMeasurement/　　　# アルゴリズム実行の経過時間・メモリ量を計測
+└─ └─ SortAlgorithms/　　　# ソートアルゴリズムを記述
+````
 ## 検証設定
-### ■ 対象アプリケーション：
+### ■ 想定アプリケーション：
 #### 受講生管理システム（提出したPFより）
 PFリンク：https://github.com/anmitsu-nagaya/StudentManagement<br>
 サイトURL：https://app.mitsuyonagaya-dev.com/<br>
@@ -65,7 +100,9 @@ PFリンク：https://github.com/anmitsu-nagaya/StudentManagement<br>
 - マージソートはデータ状態がランダムの時、最も時間計算量が大きくなる（小さな単位に分けた際のマージ回数が多くなるため）
 
 ## 検証結果
-
+- 以下が実行時の出力画面です。
+- 仮説と結果の考察までは着手できませんでした。
+https://github.com/user-attachments/assets/78dbd5d1-82c0-4589-a814-072dde5b0103
 
 ## 参考サイトリンク
 [時間計算量と空間計算量とは？アルゴリズムの性能を測る基本指標](https://qiita.com/oharu121/items/5c124e4c9eca284976b4)<br>
@@ -79,11 +116,5 @@ currentTimeMillis()クラス](https://docs.oracle.com/javase/jp/21/docs/api/java
 [Junitで単体テストをする。](https://qiita.com/ryuutamaehara/items/c8efb304b73cc0542e6f)
 [Java のメソッドで複数の値を返す方法あれこれ (Generics, Record, Triple, Tuple, 標準ライブラリや外部ライブラリを使用)](https://qiita.com/niwasawa/items/f9ed6552e18b2fa6bcbe)
 [【保存版】Gitコマンド一覧と基本的な使い方まとめ](https://qiita.com/SunSunTech/items/d4a7cb524ea55ae50986#git-status)
-
-## 操作イメージ
-
-## 環境構築方法
-
-## ディレクトリ構成
 
 
