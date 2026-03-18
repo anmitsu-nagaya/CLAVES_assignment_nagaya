@@ -102,7 +102,7 @@ PFリンク：https://github.com/anmitsu-nagaya/StudentManagement<br>
 ## 検証結果
 - 以下が実行時の出力画面です。
 - 仮説と結果の考察までは着手できませんでした。<br>
-https://github.com/user-attachments/assets/78dbd5d1-82c0-4589-a814-072dde5b0103
+![resurt](https://github.com/user-attachments/assets/78dbd5d1-82c0-4589-a814-072dde5b0103)
 
 ## 参考サイトリンク
 [時間計算量と空間計算量とは？アルゴリズムの性能を測る基本指標](https://qiita.com/oharu121/items/5c124e4c9eca284976b4)<br>
