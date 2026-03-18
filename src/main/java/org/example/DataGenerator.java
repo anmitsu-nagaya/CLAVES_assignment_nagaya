@@ -9,7 +9,7 @@ public class DataGenerator {
 
   public Integer[] randomSortData(int number) {
     Integer[] randomArray = new Integer[number];
-    for (int i = 1; i < number; i++) {
+    for (int i = 0; i < number; i++) {
       randomArray[i] = random.nextInt(number);
     }
     return randomArray;
